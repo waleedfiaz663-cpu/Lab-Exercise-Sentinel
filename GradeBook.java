@@ -12,12 +12,16 @@ public class GradeBook {
 
     
     public GradeBook(String name) {
+        
         courseName = name;
+        
     }
 
   
     public String getCourseName() {
+        
         return courseName;
+        
     }
 
   
@@ -30,25 +34,33 @@ public class GradeBook {
         int counter = 0;
 
         System.out.println("Enter grades (-1 to stop):");
+        
         grade = input.nextInt();
 
         while (grade != -1) {
 
             if (grade < 0 || grade > 100) {
+                
                 System.out.println("Invalid grade!");
+                
                 grade = input.nextInt();
+                
                 continue;
+                
             }
 
             total = total + grade;
+            
             counter++;
 
             frequencyCounter(grade);
 
             grade = input.nextInt();
+            
         }
 
         if (counter != 0) {
+            
             double average = (double) total / counter;
 
             System.out.println("\nCourse: " + getCourseName());
@@ -61,9 +73,13 @@ public class GradeBook {
             System.out.println("C: " + countC);
             System.out.println("D: " + countD);
             System.out.println("F: " + countF);
+            
         } else {
+            
             System.out.println("No grades entered.");
+            
         }
+        
     }
 
     
@@ -71,22 +87,29 @@ public class GradeBook {
 
         switch (grade / 10) {
             case 10:
+                
             case 9:
                 countA++;
                 break;
+                
             case 8:
                 countB++;
                 break;
+                
             case 7:
                 countC++;
                 break;
+                
             case 6:
                 countD++;
                 break;
+                
             default:
                 countF++;
                 break;
+                
         }
+        
     }
 
     
@@ -99,5 +122,7 @@ public class GradeBook {
 
         GradeBook gb = new GradeBook(name);
         gb.processGrades();
+        
     }
+    
 }

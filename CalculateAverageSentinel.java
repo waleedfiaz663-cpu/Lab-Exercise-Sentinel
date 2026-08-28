@@ -23,13 +23,18 @@ public class CalculateAverageSentinel {
         }
 
         if (counter != 0) {
+         
             float average = (float) total / counter;
 
             System.out.println("\nTotal grades: " + total);
+         
             System.out.printf("Average: %.2f\n", average);
         } 
+         
         else {
+         
             System.out.println("No grades entered.");
+         
         }
     }
 }
